@@ -115,46 +115,27 @@ MTBLS733_QE_HF_metapro = 'E:/workspace/MTBLS733_QE_HF/metapro/'
 MTBLS736_TripleTOF_6600_metapro = 'E:/workspace/MTBLS736_TripleTOF_6600/metapro/'
 MTBLS3038_NEG_metapro = "E:/workspace/MTBLS3038_NEG/metapro/"
 MTBLS3038_POS_metapro = 'E:/workspace/MTBLS3038_POS/metapro/'
-MTBLS5430_Lip_NEG_metapro = 'E:/workspace/MTBLS5430_Lip_NEG/metapro/'
-MTBLS5430_Lip_POS_metapro = 'E:/workspace/MTBLS5430_Lip_POS/metapro/'
-MTBLS5430_Metabo_NEG_metapro = 'E:/workspace/MTBLS5430_Metabo_NEG/metapro/'
-MTBLS5430_Metabo_POS_metapro = 'E:/workspace/MTBLS5430_Metabo_POS/metapro/'
 
 MTBLS733_QE_HF_openms = 'E:/workspace/MTBLS733_QE_HF/openms/'
 MTBLS736_TripleTOF_6600_openms = 'E:/workspace/MTBLS736_TripleTOF_6600/openms/'
 MTBLS3038_NEG_openms = 'E:/workspace/MTBLS3038_NEG/openms/'
 MTBLS3038_POS_openms = 'E:/workspace/MTBLS3038_POS/openms/'
-MTBLS5430_Lip_NEG_openms = 'E:/workspace/MTBLS5430_Lip_NEG/openms/'
-MTBLS5430_Lip_POS_openms = 'E:/workspace/MTBLS5430_Lip_POS/openms/'
-MTBLS5430_Metabo_NEG_openms = 'E:/workspace/MTBLS5430_Metabo_NEG/openms/'
-MTBLS5430_Metabo_POS_openms = 'E:/workspace/MTBLS5430_Metabo_POS/openms/'
 
 MTBLS733_QE_HF_mzmine2 = 'E:/workspace/MTBLS733_QE_HF/mzmine2/'
 MTBLS736_TripleTOF_6600_mzmine2 = 'E:/workspace/MTBLS736_TripleTOF_6600/mzmine2/'
 MTBLS3038_NEG_mzmine2 = 'E:/workspace/MTBLS3038_NEG/mzmine2/'
 MTBLS3038_POS_mzmine2 = 'E:/workspace/MTBLS3038_POS/mzmine2/'
-MTBLS5430_Lip_NEG_mzmine2 = 'E:/workspace/MTBLS5430_Lip_NEG/mzmine2/'
-MTBLS5430_Lip_POS_mzmine2 = 'E:/workspace/MTBLS5430_Lip_POS/mzmine2/'
-MTBLS5430_Metabo_NEG_mzmine2 = 'E:/workspace/MTBLS5430_Metabo_NEG/mzmine2/'
-MTBLS5430_Metabo_POS_mzmine2 = 'E:/workspace/MTBLS5430_Metabo_POS/mzmine2/'
 
 MTBLS733_QE_HF_xcms = 'E:/workspace/MTBLS733_QE_HF/xcms/'
 MTBLS736_TripleTOF_6600_xcms = 'E:/workspace/MTBLS736_TripleTOF_6600/xcms/'
 MTBLS3038_NEG_xcms = 'E:/workspace/MTBLS3038_NEG/xcms/'
 MTBLS3038_POS_xcms = 'E:/workspace/MTBLS3038_POS/xcms/'
-MTBLS5430_Lip_NEG_xcms = 'E:/workspace/MTBLS5430_Lip_NEG/xcms/'
-MTBLS5430_Lip_POS_xcms = 'E:/workspace/MTBLS5430_Lip_POS/xcms/'
-MTBLS5430_Metabo_NEG_xcms = 'E:/workspace/MTBLS5430_Metabo_NEG/xcms/'
-MTBLS5430_Metabo_POS_xcms = 'E:/workspace/MTBLS5430_Metabo_POS/xcms/'
 
 MTBLS733_QE_HF_AntDAS = 'E:/workspace/MTBLS733_QE_HF/AntDAS/'
 MTBLS736_TripleTOF_6600_AntDAS = 'E:/workspace/MTBLS736_TripleTOF_6600/AntDAS/'
 MTBLS3038_NEG_AntDAS = "E:/workspace/MTBLS3038_NEG/AntDAS/"
 MTBLS3038_POS_AntDAS = 'E:/workspace/MTBLS3038_POS/AntDAS/'
-MTBLS5430_Lip_NEG_AntDAS = 'E:/workspace/MTBLS5430_Lip_NEG/AntDAS/'
-MTBLS5430_Lip_POS_AntDAS = 'E:/workspace/MTBLS5430_Lip_POS/AntDAS/'
-MTBLS5430_Metabo_NEG_AntDAS = 'E:/workspace/MTBLS5430_Metabo_NEG/AntDAS/'
-MTBLS5430_Metabo_POS_AntDAS = 'E:/workspace/MTBLS5430_Metabo_POS/AntDAS/'
+
 
 AT_metapro = 'E:/workspace/AT/metapro/'
 EC_H_metapro = 'E:/workspace/EC_H/metapro/'
@@ -198,10 +179,6 @@ MTBLS733_QE_HF_samples = c('SA1', 'SA2', 'SA3', 'SA4', 'SA5', 'SB1', 'SB2', 'SB3
 MTBLS736_TripleTOF_6600_samples = c('SampleA_1', 'SampleA_2', 'SampleA_3', 'SampleA_4', 'SampleB_1', 'SampleB_2', 'SampleB_3', 'SampleB_4')
 MTBLS3038_NEG_samples = c('12-1G','12-1M','12-2G','12-2M','12-3G','12-3M','12-4G','12-4M','17-1G','17-1M','17-2G','17-2M','17-3G','17-3M', '17-4G','17-4M','2-1G','2-1M','2-2G','2-2M','2-3G','2-3M','2-4G','2-4M','21-1G','21-1M','21-2G','21-2M','21-3G','21-3M','21-4G','21-4M','7-1G','7-1M','7-2G','7-2M','7-3G','7-3M','7-4G','7-4M','QC01','QC02','QC03','QC04','QC05')
 MTBLS3038_POS_samples = c('12-1G','12-1M','12-2G','12-2M','12-3G','12-3M','12-4G','12-4M','17-1G','17-1M','17-2G','17-2M','17-3G','17-3M', '17-4G','17-4M','2-1G','2-1M','2-2G','2-2M','2-3G','2-3M','2-4G','2-4M','21-1G','21-1M','21-2G','21-2M','21-3G','21-3M','21-4G','21-4M','7-1G','7-1M','7-2G','7-2M','7-3G','7-3M','7-4G','7-4M','QC01','QC02','QC03','QC04','QC05')
-MTBLS5430_Lip_NEG_samples = c('BA_1h_1', 'BA_1h_2', 'BA_1h_3', 'BA_24h_1','BA_24h_2', 'BA_24h_3', 'BA_24h_4', 'BA_24h_5', 'BA_3h_1', 'BA_3h_2', 'BA_3h_3', 'BA_6h_1', 'BA_6h_2', 'BA_6h_3', 'BA_Cont1', 'BA_Cont2', 'BA_Cont3','DR_1h_1', 'DR_1h_2', 'DR_1h_3','DR_24h_1', 'DR_24h_2','DR_24h_3', 'DR_3h_1', 'DR_3h_2', 'DR_3h_3', 'DR_6h_1', 'DR_6h_2', 'DR_6h_3', 'DR_Cont1','DR_Cont2', 'DR_Cont3', 'QC1', 'QC2', 'QC3', 'QC4', 'QC5', 'QC6')
-MTBLS5430_Lip_POS_samples = c('BA_1h_1', 'BA_1h_2', 'BA_1h_3', 'BA_24h_1','BA_24h_2', 'BA_24h_3', 'BA_24h_4', 'BA_24h_5', 'BA_3h_1', 'BA_3h_2', 'BA_3h_3', 'BA_6h_1', 'BA_6h_2', 'BA_6h_3', 'BA_Cont1', 'BA_Cont2', 'BA_Cont3','DR_1h_1', 'DR_1h_2', 'DR_1h_3','DR_24h_1', 'DR_24h_2','DR_24h_3', 'DR_3h_1', 'DR_3h_2', 'DR_3h_3', 'DR_6h_1', 'DR_6h_2', 'DR_6h_3', 'DR_Cont1','DR_Cont2', 'DR_Cont3', 'QC1', 'QC2', 'QC3', 'QC4', 'QC5', 'QC6')
-MTBLS5430_Metabo_NEG_samples = c('BA_1h_1', 'BA_1h_2', 'BA_1h_3', 'BA_24h_1','BA_24h_2', 'BA_24h_3', 'BA_24h_4', 'BA_24h_5', 'BA_3h_1', 'BA_3h_2', 'BA_3h_3', 'BA_6h_1', 'BA_6h_2', 'BA_6h_3', 'BA_Cont1', 'BA_Cont2', 'BA_Cont3','DR_1h_1', 'DR_1h_2', 'DR_1h_3','DR_24h_1', 'DR_24h_2','DR_24h_3', 'DR_3h_1', 'DR_3h_2', 'DR_3h_3', 'DR_6h_1', 'DR_6h_2', 'DR_6h_3', 'DR_Cont1','DR_Cont2', 'DR_Cont3', 'QC1', 'QC2', 'QC3', 'QC4', 'QC5', 'QC6')
-MTBLS5430_Metabo_POS_samples = c('BA_1h_1', 'BA_1h_2', 'BA_1h_3', 'BA_24h_1','BA_24h_2', 'BA_24h_3', 'BA_24h_4', 'BA_24h_5', 'BA_3h_1', 'BA_3h_2', 'BA_3h_3', 'BA_6h_1', 'BA_6h_2', 'BA_6h_3', 'BA_Cont1', 'BA_Cont2', 'BA_Cont3','DR_1h_1', 'DR_1h_2', 'DR_1h_3','DR_24h_1', 'DR_24h_2','DR_24h_3', 'DR_3h_1', 'DR_3h_2', 'DR_3h_3', 'DR_6h_1', 'DR_6h_2', 'DR_6h_3', 'DR_Cont1','DR_Cont2', 'DR_Cont3', 'QC1', 'QC2', 'QC3', 'QC4', 'QC5', 'QC6')
 
 AT_samples = c('0_1', '0_2', '0_3', '24_1', '24_2', '24_3', '36_1', '36_2', '36_3', '48_1', '48_2', '48_3', '60_1', '60_2', '60_3', '72_1', '72_2', '72_3')
 EC_H_samples = c('02', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21')
@@ -214,11 +191,11 @@ Benchmark_FC_samples = c('10_R1','10_R2','10_R3','15_R1','15_R2','15_R3','20_R1'
 
 
 ```{r eval=FALSE, warning=FALSE}
-data_names <- c("MTBLS5430_Lip_POS", "MTBLS5430_Metabo_NEG", "MTBLS5430_Metabo_POS")  #"MTBLS733_QE_HF", "MTBLS736_TripleTOF_6600"
+data_names <- c()  #"MTBLS733_QE_HF", "MTBLS736_TripleTOF_6600"
 feature_sources <- c("metapro", "mzmine2", "openms", "xcms", "AntDAS") 
 
-bws = c(9, 7.5, 4.5)
-binsizes = c(0.06, 0.004, 0.06)
+bws = c()
+binsizes = c()
 
 timecost_results <- data.frame(DataName = character(), 
                                 FeatureSource = character(), 

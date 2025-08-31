@@ -13,7 +13,7 @@ import pandas as pd
 import numpy as np
 
 
-data_names = ["MTBLS733_QE_HF","MTBLS736_TripleTOF_6600","MTBLS3038_NEG","MTBLS3038_POS","MTBLS5430_Lip_NEG", "MTBLS5430_Lip_POS", "MTBLS5430_Metabo_NEG", "MTBLS5430_Metabo_POS", "AT", "EC_H", "Benchmark_FC", "UPS_M", "UPS_Y"]#"MTBLS733_QE_HF","MTBLS736_TripleTOF_6600","MTBLS3038_NEG","MTBLS3038_POS","MTBLS5430_Lip_NEG", "MTBLS5430_Lip_POS", "MTBLS5430_Metabo_NEG", "MTBLS5430_Metabo_POS", "AT", "EC_H", "Benchmark_FC", "UPS_Y", "UPS_M"
+data_names = ["MTBLS733_QE_HF","MTBLS736_TripleTOF_6600","MTBLS3038_NEG","MTBLS3038_POS", "AT", "EC_H", "Benchmark_FC", "UPS_M", "UPS_Y"]#"MTBLS733_QE_HF","MTBLS736_TripleTOF_6600","MTBLS3038_NEG","MTBLS3038_POS", "AT", "EC_H", "Benchmark_FC", "UPS_Y", "UPS_M"
 median = True
 
 for data_name in data_names:
@@ -75,8 +75,8 @@ for data_name in data_names:
         plt.title(title, fontsize=25, fontweight='regular', fontfamily='Arial', pad=20)
         plt.xlabel(x_label[n], fontsize=25, fontweight='regular', fontfamily='Arial', labelpad=5)
         plt.ylabel(y_label[n], fontsize=25, fontweight='regular', fontfamily='Arial', labelpad=5)
-        plt.tick_params(axis='both', which='major', labelsize=20)  # 设置主刻度标签大小
-        plt.tick_params(axis='both', which='minor', labelsize=20)  # 设置次刻度标签大小
+        plt.tick_params(axis='both', which='major', labelsize=20)
+        plt.tick_params(axis='both', which='minor', labelsize=20)
         plt.subplots_adjust(left=0.2)
 
         save_name = ['mz', 'RT', 'log10(FI)', 'log2(FI)']

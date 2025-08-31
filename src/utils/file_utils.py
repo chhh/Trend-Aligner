@@ -41,7 +41,7 @@ def load_feature_lists(file_folder, skip_line, separator, mz_col_idx, rt_col_idx
 
 def save_params(save_path, result_file_params, coarse_alignment_params, fine_matching_params):
     if not os.path.exists(save_path):
-        os.mkdir(save_path)
+        os.makedirs(save_path, exist_ok=True)
     file = open(os.path.join(save_path, 'params.txt'), 'w')
 
     # ResultFileReadingParams

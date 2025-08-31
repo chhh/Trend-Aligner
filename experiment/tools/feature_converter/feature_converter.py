@@ -132,7 +132,20 @@ class FeatureConverter:
     def _convert_mzmine2(self):
         """Convert MZmine2 feature list"""
         df = pd.read_csv(self.path, sep=self.separator)
-        df = df[['row m/z', 'row retention time', '* Peak area', '* Peak m/z min', '* Peak m/z max', '* Peak RT start', '* Peak RT end']]
+        columns_to_find = [
+            "row m/z",
+            "row retention time",
+            "Peak area",
+            "Peak m/z min",
+            "Peak m/z max",
+            "Peak RT start",
+            "Peak RT end"
+        ]
+        matched_columns = [
+            col for col in df.columns
+            if any(keyword in col for keyword in columns_to_find)
+        ]
+        df = df[matched_columns]
         out_path, sample_name = self._get_output_path()
         df.to_csv(out_path, header=False, index=False)
         print(f"{sample_name} conversion finished.")

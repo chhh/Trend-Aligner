@@ -107,7 +107,7 @@ def eval(data_name, feature_source, align_mz_tolerance, align_rt_tolerance, matc
     writer.writerows(result_data)
     file.close()
 
-eval('MTBLS733_QE_HF', 'metapro', align_mz_tolerance=0.01, align_rt_tolerance=0.6, match_mz_tolerance=0.01, match_rt_tolerance=0.6)
+# eval('MTBLS733_QE_HF', 'metapro', align_mz_tolerance=0.01, align_rt_tolerance=0.6, match_mz_tolerance=0.01, match_rt_tolerance=0.6)
 # eval('MTBLS733_QE_HF', 'mzmine2', align_mz_tolerance=0.01, align_rt_tolerance=0.6, match_mz_tolerance=0.01, match_rt_tolerance=0.6)
 # eval('MTBLS733_QE_HF', 'openms', align_mz_tolerance=0.01, align_rt_tolerance=0.6, match_mz_tolerance=0.01, match_rt_tolerance=0.6)
 # eval('MTBLS733_QE_HF', 'xcms', align_mz_tolerance=0.01, align_rt_tolerance=0.6, match_mz_tolerance=0.01, match_rt_tolerance=0.6)
@@ -131,29 +131,6 @@ eval('MTBLS733_QE_HF', 'metapro', align_mz_tolerance=0.01, align_rt_tolerance=0.
 # eval('MTBLS3038_POS', 'xcms', align_mz_tolerance=0.05, align_rt_tolerance=0.2, match_mz_tolerance=0.05, match_rt_tolerance=0.2)
 # eval('MTBLS3038_POS', 'AntDAS', align_mz_tolerance=0.05, align_rt_tolerance=0.2, match_mz_tolerance=0.05, match_rt_tolerance=0.2)
 #
-# eval('MTBLS5430_Lip_NEG', 'metapro', align_mz_tolerance=0.015, align_rt_tolerance=0.2, match_mz_tolerance=0.015, match_rt_tolerance=0.2)
-# eval('MTBLS5430_Lip_NEG', 'mzmine2', align_mz_tolerance=0.015, align_rt_tolerance=0.2, match_mz_tolerance=0.015, match_rt_tolerance=0.2)
-# eval('MTBLS5430_Lip_NEG', 'openms', align_mz_tolerance=0.015, align_rt_tolerance=0.2, match_mz_tolerance=0.015, match_rt_tolerance=0.2)
-# eval('MTBLS5430_Lip_NEG', 'xcms', align_mz_tolerance=0.015, align_rt_tolerance=0.2, match_mz_tolerance=0.015, match_rt_tolerance=0.2)
-# eval('MTBLS5430_Lip_NEG', 'AntDAS', align_mz_tolerance=0.015, align_rt_tolerance=0.2, match_mz_tolerance=0.015, match_rt_tolerance=0.2)
-#
-# eval('MTBLS5430_Lip_POS', 'metapro', align_mz_tolerance=0.03, align_rt_tolerance=0.4, match_mz_tolerance=0.03, match_rt_tolerance=0.4)
-# eval('MTBLS5430_Lip_POS', 'mzmine2', align_mz_tolerance=0.03, align_rt_tolerance=0.4, match_mz_tolerance=0.03, match_rt_tolerance=0.4)
-# eval('MTBLS5430_Lip_POS', 'openms', align_mz_tolerance=0.03, align_rt_tolerance=0.4, match_mz_tolerance=0.03, match_rt_tolerance=0.4)
-# eval('MTBLS5430_Lip_POS', 'xcms', align_mz_tolerance=0.03, align_rt_tolerance=0.4, match_mz_tolerance=0.03, match_rt_tolerance=0.4)
-# eval('MTBLS5430_Lip_POS', 'AntDAS', align_mz_tolerance=0.03, align_rt_tolerance=0.4, match_mz_tolerance=0.03, match_rt_tolerance=0.4)
-#
-# eval('MTBLS5430_Metabo_NEG', 'metapro', align_mz_tolerance=0.002, align_rt_tolerance=0.25, match_mz_tolerance=0.002, match_rt_tolerance=0.25)
-# eval('MTBLS5430_Metabo_NEG', 'mzmine2', align_mz_tolerance=0.002, align_rt_tolerance=0.25, match_mz_tolerance=0.002, match_rt_tolerance=0.25)
-# eval('MTBLS5430_Metabo_NEG', 'openms', align_mz_tolerance=0.002, align_rt_tolerance=0.25, match_mz_tolerance=0.002, match_rt_tolerance=0.25)
-# eval('MTBLS5430_Metabo_NEG', 'xcms', align_mz_tolerance=0.002, align_rt_tolerance=0.25, match_mz_tolerance=0.002, match_rt_tolerance=0.25)
-# eval('MTBLS5430_Metabo_NEG', 'AntDAS', align_mz_tolerance=0.002, align_rt_tolerance=0.25, match_mz_tolerance=0.002, match_rt_tolerance=0.25)
-#
-# eval('MTBLS5430_Metabo_POS', 'metapro', align_mz_tolerance=0.03, align_rt_tolerance=0.2, match_mz_tolerance=0.03, match_rt_tolerance=0.2)
-# eval('MTBLS5430_Metabo_POS', 'mzmine2', align_mz_tolerance=0.03, align_rt_tolerance=0.2, match_mz_tolerance=0.03, match_rt_tolerance=0.2)
-# eval('MTBLS5430_Metabo_POS', 'openms', align_mz_tolerance=0.03, align_rt_tolerance=0.2, match_mz_tolerance=0.03, match_rt_tolerance=0.2)
-# eval('MTBLS5430_Metabo_POS', 'xcms', align_mz_tolerance=0.03, align_rt_tolerance=0.2, match_mz_tolerance=0.03, match_rt_tolerance=0.2)
-# eval('MTBLS5430_Metabo_POS', 'AntDAS', align_mz_tolerance=0.03, align_rt_tolerance=0.2, match_mz_tolerance=0.03, match_rt_tolerance=0.2)
 #
 # eval('AT', 'metapro', align_mz_tolerance=0.03, align_rt_tolerance=3.0, match_mz_tolerance=0.03, match_rt_tolerance=3.0)
 # eval('AT', 'mzmine2', align_mz_tolerance=0.03, align_rt_tolerance=3.0, match_mz_tolerance=0.03, match_rt_tolerance=3.0)

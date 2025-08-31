@@ -74,13 +74,8 @@ sample_names
 MTBLS733_QE_HF_samples = c('SA1', 'SA2', 'SA3', 'SA4', 'SA5', 'SB1', 'SB2', 'SB3', 'SB4', 'SB5')
 MTBLS736_TripleTOF_6600_samples = c('SampleA_1', 'SampleA_2', 'SampleA_3', 'SampleA_4', 'SampleB_1', 'SampleB_2', 'SampleB_3', 'SampleB_4')
 MTBLS3038_NEG_samples = c('12-1G','12-1M','12-2G','12-2M','12-3G','12-3M','12-4G','12-4M','17-1G','17-1M','17-2G','17-2M','17-3G','17-3M', '17-4G','17-4M','2-1G','2-1M','2-2G','2-2M','2-3G','2-3M','2-4G','2-4M','21-1G','21-1M','21-2G','21-2M','21-3G','21-3M','21-4G','21-4M','7-1G','7-1M','7-2G','7-2M','7-3G','7-3M','7-4G','7-4M','QC01','QC02','QC03','QC04','QC05')
-
 MTBLS3038_POS_samples = c('12-1G','12-1M','12-2G','12-2M','12-3G','12-3M','12-4G','12-4M','17-1G','17-1M','17-2G','17-2M','17-3G','17-3M', '17-4G','17-4M','2-1G','2-1M','2-2G','2-2M','2-3G','2-3M','2-4G','2-4M','21-1G','21-1M','21-2G','21-2M','21-3G','21-3M','21-4G','21-4M','7-1G','7-1M','7-2G','7-2M','7-3G','7-3M','7-4G','7-4M','QC01','QC02','QC03','QC04','QC05')
 
-MTBLS5430_Lip_NEG_samples = c('BA_1h_1', 'BA_1h_2', 'BA_1h_3', 'BA_24h_1','BA_24h_2', 'BA_24h_3', 'BA_24h_4', 'BA_24h_5', 'BA_3h_1', 'BA_3h_2', 'BA_3h_3', 'BA_6h_1', 'BA_6h_2', 'BA_6h_3', 'BA_Cont1', 'BA_Cont2', 'BA_Cont3','DR_1h_1', 'DR_1h_2', 'DR_1h_3','blank1', 'blank2', 'blank3','DR_24h_1', 'DR_24h_2','DR_24h_3', 'DR_3h_1', 'DR_3h_2', 'DR_3h_3', 'DR_6h_1', 'DR_6h_2', 'DR_6h_3', 'DR_Cont1','DR_Cont2', 'DR_Cont3', 'QC1', 'QC2', 'QC3', 'QC4', 'QC5', 'QC6')
-MTBLS5430_Lip_POS_samples = c('BA_1h_1', 'BA_1h_2', 'BA_1h_3', 'BA_24h_1','BA_24h_2', 'BA_24h_3', 'BA_24h_4', 'BA_24h_5', 'BA_3h_1', 'BA_3h_2', 'BA_3h_3', 'BA_6h_1', 'BA_6h_2', 'BA_6h_3', 'BA_Cont1', 'BA_Cont2', 'BA_Cont3','DR_1h_1', 'DR_1h_2', 'DR_1h_3','blank1', 'blank2', 'blank3','DR_24h_1', 'DR_24h_2','DR_24h_3', 'DR_3h_1', 'DR_3h_2', 'DR_3h_3', 'DR_6h_1', 'DR_6h_2', 'DR_6h_3', 'DR_Cont1','DR_Cont2', 'DR_Cont3', 'QC1', 'QC2', 'QC3', 'QC4', 'QC5', 'QC6')
-MTBLS5430_Metabo_NEG_samples = c('BA_1h_1', 'BA_1h_2', 'BA_1h_3', 'BA_24h_1','BA_24h_2', 'BA_24h_3', 'BA_24h_4', 'BA_24h_5', 'BA_3h_1', 'BA_3h_2', 'BA_3h_3', 'BA_6h_1', 'BA_6h_2', 'BA_6h_3', 'BA_Cont1', 'BA_Cont2', 'BA_Cont3','blank1', 'blank2', 'blank3','DR_1h_1', 'DR_1h_2', 'DR_1h_3','DR_24h_1', 'DR_24h_2','DR_24h_3', 'DR_3h_1', 'DR_3h_2', 'DR_3h_3', 'DR_6h_1', 'DR_6h_2', 'DR_6h_3', 'DR_Cont1','DR_Cont2', 'DR_Cont3', 'QC1', 'QC2', 'QC3', 'QC4', 'QC5', 'QC6')
-MTBLS5430_Metabo_POS_samples = c('BA_1h_1', 'BA_1h_2', 'BA_1h_3', 'BA_24h_1','BA_24h_2', 'BA_24h_3', 'BA_24h_4', 'BA_24h_5', 'BA_3h_1', 'BA_3h_2', 'BA_3h_3', 'BA_6h_1', 'BA_6h_2', 'BA_6h_3', 'BA_Cont1', 'BA_Cont2', 'BA_Cont3','blank1', 'blank2', 'blank3','DR_1h_1', 'DR_1h_2', 'DR_1h_3','DR_24h_1', 'DR_24h_2','DR_24h_3', 'DR_3h_1', 'DR_3h_2', 'DR_3h_3', 'DR_6h_1', 'DR_6h_2', 'DR_6h_3', 'DR_Cont1','DR_Cont2', 'DR_Cont3', 'QC1', 'QC2', 'QC3', 'QC4', 'QC5', 'QC6')
 
 AT_samples = c('0_1', '0_2', '0_3', '24_1', '24_2', '24_3', '36_1', '36_2', '36_3', '48_1', '48_2', '48_3', '60_1', '60_2', '60_3', '72_1', '72_2', '72_3')
 EC_H_samples = c('02', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21')
@@ -140,58 +135,6 @@ result = as.data.frame(chromPeaks(MTBLS3038_POS_feature))
 save_feature(result, 'MTBLS3038_POS', MTBLS3038_POS_samples)
 ```
 
-
-
-
-```{r warning=FALSE}
-# MTBLS5430_Lip_NEG
-MTBLS5430_Lip_NEG_xdata <- load_mzml(data_name = 'MTBLS5430_Lip_NEG')
-cwp = CentWaveParam(peakwidth = c(3,60), noise  = 50000, prefilter = c(3,100000), mzdiff = 0.01)
-MTBLS5430_Lip_NEG_feature = findChromPeaks(MTBLS5430_Lip_NEG_xdata, param = cwp)
-result = as.data.frame(chromPeaks(MTBLS5430_Lip_NEG_feature))
-save_feature(result, 'MTBLS5430_Lip_NEG', MTBLS5430_Lip_NEG_samples)
-```
-
-
-
-
-
-
-```{r warning=FALSE}
-# MTBLS5430_Lip_POS
-MTBLS5430_Lip_POS_xdata <- load_mzml(data_name = 'MTBLS5430_Lip_POS')
-cwp = CentWaveParam(peakwidth = c(3,60), noise  = 10000, prefilter = c(6,10000), mzdiff = 0.01)
-MTBLS5430_Lip_POS_feature = findChromPeaks(MTBLS5430_Lip_POS_xdata, param = cwp)
-result = as.data.frame(chromPeaks(MTBLS5430_Lip_POS_feature))
-save_feature(result, 'MTBLS5430_Lip_POS', MTBLS5430_Lip_POS_samples)
-```
-
-
-
-
-
-
-```{r warning=FALSE}
-# MTBLS5430_Metabo_NEG
-MTBLS5430_Metabo_NEG_xdata <- load_mzml(data_name = 'MTBLS5430_Metabo_NEG')
-cwp = CentWaveParam(peakwidth = c(20,60), noise  = 10000, prefilter = c(6,5000))
-MTBLS5430_Metabo_NEG_feature = findChromPeaks(MTBLS5430_Metabo_NEG_xdata, param = cwp)
-result = as.data.frame(chromPeaks(MTBLS5430_Metabo_NEG_feature))
-save_feature(result, 'MTBLS5430_Metabo_NEG', MTBLS5430_Metabo_NEG_samples)
-```
-
-
-
-
-
-```{r warning=FALSE}
-# MTBLS5430_Metabo_POS
-MTBLS5430_Metabo_POS_xdata <- load_mzml(data_name = 'MTBLS5430_Metabo_POS')
-cwp = CentWaveParam(peakwidth = c(20,60), noise  = 10000, prefilter = c(6,5000))
-MTBLS5430_Metabo_POS_feature = findChromPeaks(MTBLS5430_Metabo_POS_xdata, param = cwp)
-result = as.data.frame(chromPeaks(MTBLS5430_Metabo_POS_feature))
-save_feature(result, 'MTBLS5430_Metabo_POS', MTBLS5430_Metabo_POS_samples)
-```
 
 
 

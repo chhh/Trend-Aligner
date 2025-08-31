@@ -9,10 +9,11 @@
 # See the Mulan PSL v2 for more details.
 
 import os
+import glob
+
 from src.main_trend_aligner import TrendAligner
 from src.utils.params import FeatureListReadingParams, CoarseAlignmentParams, FineMatchingParams
-from experiment.tools.feature_converter.FeatureConverter import FeatureConverter
-import glob
+from experiment.tools.feature_converter.feature_converter import FeatureConverter
 
 root_path = os.path.dirname(os.path.abspath(__file__))
 

@@ -7,14 +7,14 @@
 - **Reliability:** To assess real-world applicability, we further conducted application-oriented utility validation (AUV) by evaluating both the quantity and quality of aligned features when integrated with the match-between-runs function. Trend-Aligner achieved the best performance, exhibiting high sensitivity and specificity simultaneously, and identified 82.5% more peptides than MaxQuant.
 - **Efficiency:** Although Trend-Aligner requires iterative optimization for LOWESS bandwidth self-adaptation and involves complex parameter computation in LFM via beam search and Gaussian kernel density estimation, Trend-Aligner's processing speed still ranked among the top tier of all currently popular algorithms. The average runtime of Trend-Aligner was around 30 seconds.
 - **Open source:** We open-sourced Trend-Aligner under a permissive license to promote the accuracy of MS data analysis more broadly.
-- **Dataset:** We manually annotated the feature datasets for eight metabolomic and five proteomic datasets, including 4419 concensus feature and 85084 feature peak with associated m/z, RT, and peak area information. These comprehensively annotated datasets serve as valuable benchmarks for evaluating feature detection, quantification, and alignment accuracy.
+- **Dataset:** We manually annotated four metabolomic and five proteomic datasets as reference sets, comprising 3,663 consensus features and 57,652 feature peaks with associated m/z, RT, and peak area information. These comprehensively annotated datasets serve as valuable benchmarks for evaluating feature detection, quantification, and alignment accuracy.
 
 ## Trend-Aligner workflow
 ![Image](https://github.com/user-attachments/assets/2cf19cc6-518f-4425-ae32-8babb55a2f69)
 
 
 ## Datasets
-The data distributions of evaluation datasets, feature lists, alignment results, manual annotated results, RAB results, runtime, AUV results and parameters settings are available in [Zenodo](https://doi.org/10.5281/zenodo.15054538).
+The data distributions of evaluation datasets, feature lists, alignment files, manually annotated reference datasets, RAB results, AUV results and parameters settings are available in [Zenodo](https://doi.org/10.5281/zenodo.16908832).
 
 
 ## Setup

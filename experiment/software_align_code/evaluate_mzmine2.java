@@ -27,6 +27,7 @@ public class evaluate_mzmine2 {
 
     public static void eval(String[] csvFilePaths, String outputFilePath, double mz_tolerance, double ppm_mz_tolerance,
                             double rt_tolerance_before, double rt_tolerance_after, double margin, String method) {
+        System.out.println("=== MAIN METHOD STARTED ===");
         RawDataFile[] rawDataFiles = new RawDataFile[csvFilePaths.length];
         MZmineProject project = new MZmineProjectImpl();
         PeakList[] peakLists = new PeakList[csvFilePaths.length];
@@ -146,12 +147,59 @@ public class evaluate_mzmine2 {
         System.out.println("CSV saved");
     }
 
+//    public static void main(String[] args) {
+//        String[] featureSources = {"metapro", "mzmine2", "openms", "xcms", "AntDAS"};//"metapro", "mzmine2", "openms", "xcms", "dinosaur", "maxquant"
+//        String[] dataNames = {"MTBLS733_QE_HF", "MTBLS736_TripleTOF_6600", "MTBLS3038_NEG", "MTBLS3038_POS", "AT", "EC_H", "Benchmark_FC","UPS_M", "UPS_Y"};//"MTBLS733_QE_HF", "MTBLS736_TripleTOF_6600", "MTBLS3038_NEG", "MTBLS3038_POS", "AT", "EC_H", "Benchmark_FC","UPS_M", "UPS_Y"
+//        double[] mz_tolerances = {0.005, 0.01, 0.03, 0.03, 0.01, 0.01, 0.01, 0.025, 0.01};//0.05, 0.05, 0.015, 0.03,0.002, 0.03, 0.03, 0.005, 0.02, 0.025, 0.015
+//        double[] rt_befores = {0.15, 0.75, 0.3, 0.1, 0.15, 0.15, 0.1, 0.15, 1};//0.2, 0.2, 0.15, 0.15, 0.1, 0.15, 1.0, 1.0, 1.0, 0.6, 1.0
+//        double[] rt_afters = {0.3, 0.75, 0.3, 0.1, 0.2, 0.4, 0.25, 0.2, 1};//0.25, 0.1, 0.2, 0.4, 0.25, 0.2, 3.0, 0.4, 0.4, 1.0, 3.0
+//        double[] margins = {0.025, 0.3, 0.1, 0.05, 0.5, 0.2, 0.05, 0.3, 0.5};
+//        int n = 0;
+//        for (String dataName : dataNames) {
+//            for (String featureSource : featureSources) {
+//                File dataFile = new File("E:\\original data\\" + dataName + "\\filter_feature\\" + featureSource);
+////                File dataFile = new File("E:\\Benchmark-MV\\maxquant\\maxquant_example_converted");
+//                File[] dataFiles = dataFile.listFiles();
+//                double mz_tolerance = mz_tolerances[n];
+//                double rt_before = rt_befores[n];
+//                double rt_after = rt_afters[n];
+//                double margin = margins[n];
+//
+//
+//                if (dataFiles != null) {
+//                    String[] filePaths = new String[dataFiles.length];
+//                    for (int i = 0; i < dataFiles.length; i++) {
+//                        filePaths[i] = dataFiles[i].getPath();
+//                    }
+//
+//                    String outputPathRansac = "E:\\original data\\" + dataName + "\\filter_feature\\" + featureSource + "_results\\" + dataName + "_aligned_mzmine2_ransac.csv";
+////                    String outputPathRansac = "E:\\Benchmark-MV\\mzmine2_results\\Benchmark-MV_aligned_mzmine2_ransac.csv";
+//                    long startTime = System.currentTimeMillis();
+//                    eval(filePaths, outputPathRansac, mz_tolerance, 0.0, rt_before, rt_after, margin, "ransac");
+//                    System.out.println(System.currentTimeMillis() - startTime);
+//
+//                    String outputPathJoin = "E:\\original data\\" + dataName + "\\filter_feature\\" + featureSource + "_results\\" + dataName + "_aligned_mzmine2_join.csv";
+////                    String outputPathJoin = "E:\\Benchmark-MV\\mzmine2_results\\Benchmark-MV_aligned_mzmine2_join.csv";
+//                    startTime = System.currentTimeMillis();
+//                    eval(filePaths, outputPathJoin, mz_tolerance, 0.0, rt_before, rt_after, margin, "join");
+//                    System.out.println(System.currentTimeMillis() - startTime);
+//                }
+//            }
+//            n += 1;
+//        }
+//    }
+
+
+
+
+
     public static void main(String[] args) {
-        String[] featureSources = {"metapro", "mzmine", "openms", "xcms", "dinosaur", "maxquant"};
-        String[] dataNames = {"AT", "EC_H", "Benchmark_FC", "UPS_M", "UPS_Y"};//"MTBLS3038_NEG", "MTBLS3038_POS", "MTBLS5430_Lip_NEG", "MTBLS5430_Lip_POS","MTBLS5430_Metabo_NEG", "MTBLS5430_Metabo_POS"
-        double[] mz_tolerances = {0.03, 0.005, 0.02, 0.025, 0.015};//0.05, 0.05, 0.015, 0.03,0.002, 0.03
-        double[] rt_befores = {1.0, 1.0, 1.0, 0.6, 1.0};//0.2, 0.2, 0.15, 0.15, 0.1, 0.15
-        double[] rt_afters = {3.0, 0.4, 0.4, 1.0, 3.0};//0.25, 0.1, 0.2, 0.4, 0.25, 0.2
+        String[] featureSources = {"metapro"};//, "mzmine2", "openms", "xcms", "AntDAS", "mzmine2", "openms", "xcms", "dinosaur", "maxquant"
+        String[] dataNames = {"EC_H"};//"MTBLS733_QE_HF", "MTBLS736_TripleTOF_6600", "MTBLS3038_NEG", "MTBLS3038_POS", "MTBLS5430_Lip_NEG", "MTBLS5430_Lip_POS","MTBLS5430_Metabo_NEG", "MTBLS5430_Metabo_POS", "AT", "EC_H", "Benchmark_FC","UPS_M", "UPS_Y"
+        double[] mz_tolerances = {0.01, 0.01, 0.01, 0.025, 0.01};//0.05, 0.05, 0.015, 0.03,0.002, 0.03, 0.03, 0.005, 0.02, 0.025, 0.015
+        double[] rt_befores = {1, 1, 1, 0.6, 1};//0.2, 0.2, 0.15, 0.15, 0.1, 0.15, 1.0, 1.0, 1.0, 0.6, 1.0
+        double[] rt_afters = {1, 0.4, 0.4, 1, 3};//0.25, 0.1, 0.2, 0.4, 0.25, 0.2, 3.0, 0.4, 0.4, 1.0, 3.0
+        double[] margins = {0.2, 0.05};
         int n = 0;
         for (String dataName : dataNames) {
             for (String featureSource : featureSources) {
@@ -160,6 +208,8 @@ public class evaluate_mzmine2 {
                 double mz_tolerance = mz_tolerances[n];
                 double rt_before = rt_befores[n];
                 double rt_after = rt_afters[n];
+                double margin = margins[n];
+
 
                 if (dataFiles != null) {
                     String[] filePaths = new String[dataFiles.length];
@@ -168,13 +218,15 @@ public class evaluate_mzmine2 {
                     }
 
                     String outputPathRansac = "E:\\workspace\\" + dataName + "_results_" + featureSource + "\\mzmine2\\" + dataName + "_aligned_mzmine2_ransac.csv";
+//                    String outputPathRansac = "E:\\Benchmark-MV\\mzmine2_results\\Benchmark-MV_aligned_mzmine2_ransac.csv";
                     long startTime = System.currentTimeMillis();
-                    eval(filePaths, outputPathRansac, mz_tolerance, 0.0, rt_before, rt_after, 0.05, "ransac");
+                    eval(filePaths, outputPathRansac, mz_tolerance, 0.0, rt_before, rt_after, margin, "ransac");
                     System.out.println(System.currentTimeMillis() - startTime);
 
                     String outputPathJoin = "E:\\workspace\\" + dataName + "_results_" + featureSource + "\\mzmine2\\" + dataName + "_aligned_mzmine2_join.csv";
+//                    String outputPathJoin = "E:\\Benchmark-MV\\mzmine2_results\\Benchmark-MV_aligned_mzmine2_join.csv";
                     startTime = System.currentTimeMillis();
-                    eval(filePaths, outputPathJoin, mz_tolerance, 0.0, rt_before, rt_after, 0.05, "join");
+                    eval(filePaths, outputPathJoin, mz_tolerance, 0.0, rt_before, rt_after, margin, "join");
                     System.out.println(System.currentTimeMillis() - startTime);
                 }
             }

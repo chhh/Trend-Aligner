@@ -1,15 +1,15 @@
 %%
 % Load the data
-Datanames = {'AT', 'EC_H', 'Benchmark_FC', 'UPS_M', 'UPS_Y'}; % 'MTBLS3038_NEG', 'MTBLS3038_POS', 'MTBLS5430_Lip_NEG', 'MTBLS5430_Lip_POS', 'MTBLS5430_Metabo_NEG', 'MTBLS5430_Metabo_POS'
-featureSources = {'metapro', 'mzmine2', 'openms', 'xcms', 'dinosaur', 'maxquant'}; % 'metapro', 'mzmine2', 'openms', 'xcms', , 'AntDAS'
+Datanames = {}; % "MTBLS733_QE_HF", "MTBLS736_TripleTOF_6600", "MTBLS3038_NEG", "MTBLS3038_POS", "AT", "EC_H", "Benchmark_FC","UPS_M", "UPS_Y"
+featureSources = {}; % 'metapro', 'mzmine2', 'openms', 'xcms', , 'AntDAS'
 timeCosts = struct();
 FIadjustMethod = 'regression'; % {'none','median','regression'}
-RT_befores = {1, 1, 1, 0.6, 1};% 0.2, 0.2, 0.15, 0.15, 0.1, 0.15
-RT_afters = {3, 0.4, 0.4, 1, 3};% 0.25, 0.1, 0.2, 0.4, 0.25, 0.2
-MZ_befores = {0.03, 0.005, 0.02, 0.015, 0.015};% 0.05, 0.03, 0.015, 0.03, 0.002, 0.03
-MZ_afters = {0.03, 0.005, 0.02, 0.025, 0.015};% 0.05, 0.05, 0.015, 0.03, 0.002, 0.03
-log10FI_befores = {3, 0.6, 0.2, 2, 3};% 2.5, 2, 3.5, 4, 2, 2
-log10FI_afters = {2, 0.6, 0.6, 1.5, 1};% 2.5, 3.5, 1, 1.5, 1, 1.5
+RT_befores = {};
+RT_afters = {};
+MZ_befores = {};
+MZ_afters = {};
+log10FI_befores = {};
+log10FI_afters = {};
 n = 1;
 for i = 1:length(Datanames)
     Dataname = Datanames{i};  
