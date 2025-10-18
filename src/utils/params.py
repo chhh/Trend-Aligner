@@ -37,7 +37,7 @@ class CoarseAlignmentParams:
         assert isinstance(self.use_ppm, bool)
         assert isinstance(self.from_rt, float) or isinstance(self.from_rt, int)
         assert isinstance(self.to_rt, float) or isinstance(self.to_rt, int)
-        if self.frac is not 'tPRESS':
+        if self.frac != 'tPRESS':
             assert isinstance(self.frac, float) and 0 < self.frac <= 1
 
 
