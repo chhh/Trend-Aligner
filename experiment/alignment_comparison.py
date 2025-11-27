@@ -400,7 +400,7 @@ def analyze_openms_rt_distribution(lib_match_matrix, lib_matrix, align_match_mat
 
 if __name__ == '__main__':
 
-    result_root_path = 'E:/workspace'
+    result_root_path = 'E:/workspace/data'
 
     MTBLS733_QE_HF_lib_path = os.path.join(result_root_path, 'MTBLS733_QE_HF', 'MTBLS733_QE_HF_annotated.csv')
     MTBLS733_QE_HF_samples = ['SA1', 'SA2', 'SA3', 'SA4', 'SA5', 'SB1', 'SB2', 'SB3', 'SB4', 'SB5']
@@ -503,9 +503,9 @@ if __name__ == '__main__':
 
 
     # dataset_names = ["MTBLS733_QE_HF", "MTBLS736_TripleTOF_6600", "MTBLS3038_NEG", "MTBLS3038_POS", "AT", "EC_H", "Benchmark_FC","UPS_M", "UPS_Y"] #"MTBLS733_QE_HF", "MTBLS736_TripleTOF_6600", "MTBLS3038_NEG", "MTBLS3038_POS", "MTBLS5430_Lip_NEG", "MTBLS5430_Lip_POS", "MTBLS5430_Metabo_NEG", "MTBLS5430_Metabo_POS", "AT", "EC_H", "Benchmark_FC", "UPS_M", "UPS_Y"
-    dataset_names = ["EC_H"]
+    dataset_names = ["AT"]
     feature_sources = ["metapro"]#"metapro", "mzmine2", "openms", "xcms", "AntDAS", "dinosaur", "maxquant"
-    methods = ["mzmine2_join", "mzmine2_ransac"]
+    methods = ["trend-aligner"]
     #"trend-aligner", "deeprtalign", "mzmine2_join", "mzmine2_ransac", "openms", "M2S", "xcms_group", "xcms_obiwarp","AntDAS_group-based","AntDAS_coarse+precise","AntDAS_direct","AntDAS_coarse+nearest"
     for dataset_name in dataset_names:
         for feature_source in feature_sources:

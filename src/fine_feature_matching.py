@@ -159,7 +159,7 @@ def estimate_qi_and_match(feature_list_raw, feature_list_calibrated, pu, match_m
 
         if len(matches) == 0:
             continue
-        matches = np.array(matches, dtype=np.int)
+        matches = np.array(matches, dtype=int)
 
         # Convert matched indices to features
         for match in matches:

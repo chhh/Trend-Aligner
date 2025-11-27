@@ -12,23 +12,27 @@ import os
 from src.main_trend_aligner import TrendAligner
 from src.utils.params import FeatureListReadingParams, CoarseAlignmentParams, FineMatchingParams
 
-root_path = 'E:\\original data'
+root_path = 'E:\\workspace\\data'
 
 def align(dataset_name, feature_source, skip_line, mz_col_num, rt_col_num, area_col_num, mz_tolerance, use_ppm, centric_idx, rt_tolerance, frac,
           beam_mz_tol, beam_rt_tol, match_mz_tol, match_rt_tol, max_rt_tol, save_path, save_name, plot):
     try:
-        feature_folder_path = os.path.join(root_path, dataset_name, 'filter_feature', feature_source)
+        feature_folder_path = os.path.join(root_path, dataset_name, feature_source)
         feature_reading_params = FeatureListReadingParams(feature_folder_path, skip_line, mz_col_num, rt_col_num, area_col_num)
         coarse_alignment_params = CoarseAlignmentParams(mz_tolerance=mz_tolerance, use_ppm=use_ppm, centric_idx=centric_idx,
                                                               rt_tolerance=rt_tolerance, frac=frac)
         fine_matching_params = FineMatchingParams(beam_mz_tol=beam_mz_tol, beam_rt_tol=beam_rt_tol,
                                                   match_mz_tol=match_mz_tol, match_rt_tol=match_rt_tol,
                                                   max_rt_tol=max_rt_tol)
-        trend_aligner = TrendAligner(feature_reading_params, coarse_alignment_params, fine_matching_params, save_name, save_path, plot)
+        trend_aligner = TrendAligner(feature_reading_params, coarse_alignment_params, fine_matching_params, dataset_name, save_name, save_path, plot)
 
         trend_aligner.do_align()
-    except Exception:
-        pass
+    except Exception as e:
+        print(f"Error: {e}")
+        # 或者更详细的错误信息：
+        print(f"Error occurred: {type(e).__name__}: {e}")
+        import traceback
+        traceback.print_exc()
 
 
 CoarseParams = {
@@ -38,25 +42,19 @@ CoarseParams = {
     },
     "MTBLS3038_NEG": {"mz_tolerance": 0.03, "use_ppm": False, "centric_idx": 0, "rt_tolerance": 0.1, "frac": 'tPRESS'
     },
-    "MTBLS3038_POS": {"mz_tolerance": 0.005,"use_ppm": False,"centric_idx": 0,"rt_tolerance": 0.3,"frac": 'tPRESS'
+    "MTBLS3038_POS": {"mz_tolerance": 0.005, "use_ppm": False, "centric_idx": 0, "rt_tolerance": 0.3, "frac": 'tPRESS'
     },
-    "MTBLS5430_Lip_NEG": {"mz_tolerance": 0.01,"use_ppm": False,"centric_idx": 0,"rt_tolerance": 0.5,"frac": 0.8
+    "AT": {"mz_tolerance": 0.01, "use_ppm": False, "centric_idx": 0, "rt_tolerance": 2, "frac": 'tPRESS'
     },
-    "MTBLS5430_Lip_POS": {"mz_tolerance": 0.01,"use_ppm": False,"centric_idx": 0,"rt_tolerance": 0.3,"frac": 0.8
+    "EC_H": {"mz_tolerance": 0.01,"use_ppm": False,"centric_idx": 0,"rt_tolerance": 1, "frac": 'tPRESS'
     },
-    "MTBLS5430_Metabo_NEG": {"mz_tolerance": 0.005,"use_ppm": False,"centric_idx": 0,"rt_tolerance": 0.3,"frac": 'tPRESS'
+    "Benchmark_FC": {"mz_tolerance": 0.03, "use_ppm": False, "centric_idx": 0, "rt_tolerance": 1,"frac": 'tPRESS'
     },
-    "MTBLS5430_Metabo_POS": {"mz_tolerance": 0.01,"use_ppm": False,"centric_idx": 0,"rt_tolerance": 0.5,"frac": 'tPRESS'
+    "UPS_M": {"mz_tolerance": 0.01, "use_ppm": False, "centric_idx": 0, "rt_tolerance": 2, "frac": 'tPRESS'
     },
-    "AT": {"mz_tolerance": 0.01, "use_ppm": False, "centric_idx": 0, "rt_tolerance": 3, "frac": 0.3
+    "UPS_Y": {"mz_tolerance": 0.01, "use_ppm": False, "centric_idx": 0, "rt_tolerance": 4, "frac": 'tPRESS'
     },
-    "EC_H": {"mz_tolerance": 0.01,"use_ppm": False,"centric_idx": 0,"rt_tolerance": 2, "frac": 0.2
-    },
-    "Benchmark_FC": {"mz_tolerance": 0.0025,"use_ppm": False,"centric_idx": 0,"rt_tolerance": 3,"frac": 0.3
-    },
-    "UPS_M": {"mz_tolerance": 0.01, "use_ppm": False, "centric_idx": 0, "rt_tolerance": 2, "frac": 0.3
-    },
-    "UPS_Y": {"mz_tolerance": 0.01,"use_ppm": False,"centric_idx": 0,"rt_tolerance": 4,"frac": 'tPRESS'
+    "LFQbench": {"mz_tolerance": 0.01, "use_ppm": False, "centric_idx": 0, "rt_tolerance": 2, "frac": 0.1
     }
 }
 
@@ -66,39 +64,33 @@ FineParams = {
     },
     "MTBLS736_TripleTOF_6600": {"beam_mz_tol": 0.005,"beam_rt_tol": 0.2,"match_mz_tol": 0.02,"match_rt_tol": 0.2,"max_rt_tol": 1
     },
-    "MTBLS3038_NEG": {"beam_mz_tol": 0.02, "beam_rt_tol": 0.1, "match_mz_tol": 0.03, "match_rt_tol": 0.2, "max_rt_tol": 0.5
+    "MTBLS3038_NEG": {"beam_mz_tol": 0.02, "beam_rt_tol": 0.2, "match_mz_tol": 0.03, "match_rt_tol": 0.2, "max_rt_tol": 0.5
     },
-    "MTBLS3038_POS": {"beam_mz_tol": 0.005,"beam_rt_tol": 0.05,"match_mz_tol": 0.02,"match_rt_tol": 0.1,"max_rt_tol": 0.2
+    "MTBLS3038_POS": {"beam_mz_tol": 0.005, "beam_rt_tol": 0.1, "match_mz_tol": 0.02, "match_rt_tol": 0.1, "max_rt_tol": 0.5
     },
-    "MTBLS5430_Lip_NEG": {"beam_mz_tol": 0.005,"beam_rt_tol": 0.1,"match_mz_tol": 0.02,"match_rt_tol": 0.2,"max_rt_tol": 0.4
+    "AT": {"beam_mz_tol": 0.01, "beam_rt_tol": 0.5, "match_mz_tol": 0.02, "match_rt_tol": 1, "max_rt_tol": 2
     },
-    "MTBLS5430_Lip_POS": {"beam_mz_tol": 0.01, "beam_rt_tol": 0.15, "match_mz_tol": 0.02, "match_rt_tol": 0.4, "max_rt_tol": 0.8
+    "EC_H": {"beam_mz_tol": 0.01,"beam_rt_tol": 0.5,"match_mz_tol": 0.01,"match_rt_tol": 0.5,"max_rt_tol": 1
     },
-    "MTBLS5430_Metabo_NEG": {"beam_mz_tol": 0.001, "beam_rt_tol": 0.1, "match_mz_tol": 0.01, "match_rt_tol": 0.2, "max_rt_tol": 0.5
+    "Benchmark_FC": {"beam_mz_tol": 0.01, "beam_rt_tol": 0.3, "match_mz_tol": 0.01, "match_rt_tol": 0.3,"max_rt_tol": 1
     },
-    "MTBLS5430_Metabo_POS": {"beam_mz_tol": 0.005,"beam_rt_tol": 0.05,"match_mz_tol": 0.01,"match_rt_tol": 0.2,"max_rt_tol": 0.5
+    "UPS_M": {"beam_mz_tol": 0.01, "beam_rt_tol": 0.5, "match_mz_tol": 0.01, "match_rt_tol": 0.5, "max_rt_tol": 1.0
     },
-    "AT": {"beam_mz_tol": 0.01, "beam_rt_tol": 0.3, "match_mz_tol": 0.01, "match_rt_tol": 0.5, "max_rt_tol": 1
+    "UPS_Y": {"beam_mz_tol": 0.01, "beam_rt_tol": 1.0, "match_mz_tol": 0.01, "match_rt_tol": 1.0, "max_rt_tol": 2.0
     },
-    "EC_H": {"beam_mz_tol": 0.01,"beam_rt_tol": 0.2,"match_mz_tol": 0.01,"match_rt_tol": 0.2,"max_rt_tol": 0.5
-    },
-    "Benchmark_FC": {"beam_mz_tol": 0.001, "beam_rt_tol": 0.1, "match_mz_tol": 0.01, "match_rt_tol": 0.3,"max_rt_tol": 0.4
-    },
-    "UPS_M": {"beam_mz_tol": 0.01, "beam_rt_tol": 1.0, "match_mz_tol": 0.01, "match_rt_tol": 0.5, "max_rt_tol": 1.0
-    },
-    "UPS_Y": {"beam_mz_tol": 0.01, "beam_rt_tol": 0.5, "match_mz_tol": 0.01, "match_rt_tol": 0.3, "max_rt_tol": 0.5
+    "LFQbench": {"beam_mz_tol": 0.01, "beam_rt_tol": 0.5, "match_mz_tol": 0.01, "match_rt_tol": 0.3, "max_rt_tol": 0.5
     }
 }
 
-dataset_names = ["EC_H"] #"MTBLS733_QE_HF", "MTBLS736_TripleTOF_6600", "MTBLS3038_NEG", "MTBLS3038_POS", "MTBLS5430_Lip_NEG", "MTBLS5430_Lip_POS", "MTBLS5430_Metabo_NEG", "MTBLS5430_Metabo_POS", "AT", "EC_H", "Benchmark_FC", "UPS_M", "UPS_Y"
-# dataset_names = ["MTBLS5430_Lip_NEG"]
-feature_sources = ["metapro", "mzmine2", "openms", "xcms", "AntDAS", "dinosaur", "maxquant"]#"metapro", "mzmine2", "openms", "xcms", "AntDAS", "dinosaur", "maxquant"
+# dataset_names = ["MTBLS733_QE_HF", "MTBLS736_TripleTOF_6600", "MTBLS3038_NEG", "MTBLS3038_POS", "AT", "EC_H", "Benchmark_FC", "UPS_M", "UPS_Y"] #"MTBLS733_QE_HF", "MTBLS736_TripleTOF_6600", "MTBLS3038_NEG", "MTBLS3038_POS", "AT", "EC_H", "Benchmark_FC", "UPS_M", "UPS_Y"
+dataset_names = ["AT"]
+feature_sources = ["metapro"]#"metapro", "mzmine2", "openms", "xcms", "AntDAS", "dinosaur", "maxquant"
 
 for dataset_name in dataset_names:
     dataset_coarseparams = CoarseParams[dataset_name]
     dataset_fineparams = FineParams[dataset_name]
     for feature_source in feature_sources:
-        save_path = os.path.join(root_path, dataset_name, 'filter_feature',  feature_source + "_results", "trend-aligner")
+        save_path = os.path.join(root_path, dataset_name + "_results_" + feature_source, "trend-aligner")
         save_name = dataset_name + "_aligned_trend-aligner.csv"
         align(
             dataset_name,
@@ -119,6 +111,6 @@ for dataset_name in dataset_names:
             max_rt_tol=dataset_fineparams["max_rt_tol"],
             save_path=save_path,
             save_name=save_name,
-            plot=True
+            plot=False
         )
 

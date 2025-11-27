@@ -145,6 +145,8 @@ class FeatureConverter:
             col for col in df.columns
             if any(keyword in col for keyword in columns_to_find)
         ]
+        matched_columns = sorted(matched_columns,
+                                 key=lambda col: next(i for i, keyword in enumerate(columns_to_find) if keyword in col))
         df = df[matched_columns]
         out_path, sample_name = self._get_output_path()
         df.to_csv(out_path, header=False, index=False)
